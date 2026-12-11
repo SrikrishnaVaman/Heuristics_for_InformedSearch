@@ -1,0 +1,15 @@
+# result files of new runs (the report's results are kept in results/)
+output/
+quick_test/
+results.zip
+cache/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# system files
+.DS_Store

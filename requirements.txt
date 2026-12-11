@@ -1,0 +1,8 @@
+# Python 3.10 or newer
+osmnx>=1.9          # downloads street networks from OpenStreetMap
+networkx>=3.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.1   # quantile loss for gradient boosting needs 1.1+
+matplotlib>=3.7
